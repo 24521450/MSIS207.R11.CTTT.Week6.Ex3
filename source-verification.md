@@ -1,0 +1,10 @@
+# Market source verification
+
+Each percentage below refers to the population and question in its linked source. Findings are descriptive and should not be read as a universal hiring forecast.
+
+| Status | Source and finding | How it is used |
+| --- | --- | --- |
+| Corrected | [Stack Overflow Developer Survey 2026, AI](https://survey.stackoverflow.co/2026/ai). 8,402 respondents (69.3% of those answering) said they use AI or AI agents to generate code in a familiar area. In a separate trust question, 48% said they trust AI when they can readily verify the answer. | Supports portfolio work that demonstrates verified AI output. The 69.3% figure is a reported task, not an AI accuracy or developer trust measure. |
+| Corrected | [GitHub Octoverse 2026](https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/). TypeScript was the primary language in 35% of repositories created in 2026 with an observed agent signal and 24% without one. This repository comparison does not rank TypeScript as the number one language overall. | Supports strict typing and runtime schemas as a practical skill. |
+| Verified | [State of JavaScript 2025, Libraries](https://2025.stateofjs.com/en-US/libraries/). In the survey respondents' usage data, Vite passed React as the second-most-used library. | Supports familiarity with contemporary front-end tooling. This is survey usage data and is not a measure of employer demand. |
+| Corrected | [Stanford Digital Economy Lab, Canaries in the Coal Mine, August 2026](https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf#page=1). In an ADP payroll sample covering millions of U.S. workers through June 2026, employment for ages 22–25 in AI-exposed occupations was 19% below the counterfactual where it kept pace with less-exposed peers. The authors describe the result as an early observational indicator, with caveats about education and sample differences. | Adds context for building skills that combine AI use with testing, system understanding and review. It does not say that all software jobs or all entry-level hiring fell by 19%. |
