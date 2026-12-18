@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+:root { color: #192934; background: #f4f6f5; font: 1rem/1.5 system-ui, sans-serif; }
+main { width: min(100% - 2rem, 62rem); margin: 2rem auto 4rem; }
+header { background: #163342; color: #fff; padding: clamp(1.4rem,5vw,3rem); border-radius: 1rem; margin-bottom: 2rem; }
+h1 { margin: 0; line-height: 1.05; font-size: clamp(2rem,6vw,4rem); letter-spacing: -.05em; }
+h2 { line-height: 1.2; font-size: 1.25rem; margin-top: 0; }
+header p { margin-bottom: 0; }
+label, legend { font-weight: 650; }
+input[type=search] { width: min(100%,26rem); display: block; padding: .65rem; font: inherit; margin: .35rem 0 1rem; }
+fieldset { border: 0; margin: 0; padding: 0; }
+#filters { display: flex; flex-wrap: wrap; gap: .65rem 1rem; }
+#filters input { accent-color: #1c5a52; margin-right: .45rem; }
+#tracks { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap: 1rem; padding: 0; list-style: none; }
+#tracks li { background: #fff; padding: 1.25rem; border: 1px solid #cbd8d4; border-radius: .75rem; }
+#tracks p:last-child { margin: .25rem 0 0; }
+#sources { padding-left: 1.2rem; }
+#sources p { margin-top: .25rem; }
+a { color: #13554c; }
+:focus-visible { outline: 3px solid #177973; outline-offset: 3px; }
