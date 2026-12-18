@@ -10,7 +10,7 @@ export const sources = z.array(sourceSchema).parse([
   {
     title: 'Stack Overflow Developer Survey 2026',
     url: 'https://survey.stackoverflow.co/2026/ai',
-    summary: '48% of respondents to the AI trust question said they trust AI when they can readily verify the answer. This supports practicing how to validate a result.',
+    summary: '48% of respondents to the AI trust question said they trust AI when they can readily verify the answer. Among respondents to a separate task question, 69.3% use AI to generate code in familiar areas.',
   },
   {
     title: 'GitHub Octoverse 2026',
